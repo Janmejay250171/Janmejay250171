@@ -9,13 +9,13 @@
     <img src="https://img.shields.io/badge/Portfolio-janmejaypratapsingh.pages.dev-1A1814?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/janmejaypratapsingh">
-    <img src="https://img.shields.io/badge/LinkedIn-janmejaypratapsingh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://codolio.com/profile/Janmejay_037">
     <img src="https://img.shields.io/badge/Codolio-Janmejay__037-E85D3F?style=flat-square&logo=codeforces&logoColor=white" alt="Codolio" />
   </a>
   <a href="mailto:janmejaysingh1201@gmail.com">
-    <img src="https://img.shields.io/badge/Email-janmejaysingh1201%40gmail.com-315FEA?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Say_Hi-315FEA?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -47,14 +47,14 @@ I like turning messy real-world inputs — insurance PDFs, phone cameras, flood-
 
 ### Toolkit
 
-**Languages**
+**Languages**<br />
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=1A1814)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-**Backend & Web**
+**Backend & Web**<br />
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -63,7 +63,7 @@ I like turning messy real-world inputs — insurance PDFs, phone cameras, flood-
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**AI / ML, Graphics & Automation**
+**AI / ML, Graphics & Automation**<br />
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NetworkX](https://img.shields.io/badge/NetworkX-2C5282?style=flat-square&logo=python&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
