@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Janmejay Pratap Singh — Software, AI and 3D Video Automation">
+  <defs>
+    <linearGradient id="bgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13161C"/>
+      <stop offset="55%" stop-color="#0F1218"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glowBlueD" cx="12%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#4F7DF9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4F7DF9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowApricotD" cx="88%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#E85D3F" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E85D3F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowVioletD" cx="55%" cy="100%" r="42%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridD" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#F0F6FC" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="198.5" rx="16" fill="url(#bgD)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="198" rx="16" fill="url(#gridD)"/>
+  <rect x="1" y="1" width="898" height="198" rx="16" fill="url(#glowBlueD)"/>
+  <rect x="1" y="1" width="898" height="198" rx="16" fill="url(#glowApricotD)"/>
+  <rect x="1" y="1" width="898" height="198" rx="16" fill="url(#glowVioletD)"/>
+
+  <!-- Minimal top status pill -->
+  <rect x="44" y="34" width="276" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle cx="59" cy="46" r="4" fill="#60A5FA"/>
+  <text x="71" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.06em" fill="#C9D1D9">AIT PUNE · B.TECH CE &apos;29 · 9.33 CGPA</text>
+
+  <!-- Main Name -->
+  <text x="44" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" letter-spacing="-0.02em" fill="#F0F6FC">
+    Janmejay <tspan font-style="italic" fill="#7DA2FF">Pratap</tspan> Singh
+  </text>
+
+  <!-- Subtitle -->
+  <text x="45" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#9BA6B2">
+    Building reliable software, practical AI tools, and automated 3D video workflows.
+  </text>
+
+  <!-- Subtle 4-world color dots bar on the bottom right -->
+  <g transform="translate(758, 160)">
+    <rect x="0" y="0" width="98" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="16" cy="10" r="4" fill="#F07B60"/>
+    <circle cx="32" cy="10" r="4" fill="#A78BFA"/>
+    <circle cx="48" cy="10" r="4" fill="#2DD4BF"/>
+    <circle cx="64" cy="10" r="4" fill="#60A5FA"/>
+    <text x="76" y="13.5" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600" fill="#8B949E">04</text>
+  </g>
+
+  <!-- Architectural geometric accent on right (editorial J seal motif, dark variant) -->
+  <g transform="translate(762, 34)">
+    <rect x="0" y="0" width="94" height="94" rx="22" fill="#161B22" stroke="#F0F6FC" stroke-width="3" stroke-opacity="0.88"/>
+    <rect x="7" y="7" width="80" height="80" rx="16" fill="none" stroke="#60A5FA" stroke-width="1.5" opacity="0.38"/>
+    <path d="M38 22 L64 22 L64 28 L56 28 L56 57 C56 70 47 76 35 76 C26 76 20 71 20 65 C20 61 23 58 26.5 58 C30 58 32 60 32 63.5 C32 65.5 31.3 67 30 68 C31.5 69.5 33 70 35 70 C41.5 70 46 65.5 46 57 L46 28 L38 28 Z" fill="#F0F6FC"/>
+    <path d="M65 39 L74 30" stroke="#60A5FA" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="70" cy="67" r="6" fill="#E85D3F"/>
+  </g>
+</svg>
